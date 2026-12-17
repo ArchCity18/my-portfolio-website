@@ -9,15 +9,12 @@ projects.html      Full project catalog
 kora.html          Kora Industries showcase
 about.html         Bio & background
 contact.html       Contact form + info
-css/styles.css     All styling (single stylesheet)
-js/main.js         Nav, form validation, small interactions
+styles.css        All styling (single stylesheet)
+main.js           Nav, form validation, small interactions
 ```
 
-## Before you deploy
-- **Email**: `contact.html` uses a placeholder `hello@example.com` — swap in your real email.
-- **Contact form**: runs client-side only right now (no backend). To actually receive messages, wire it to a service like Formspree or EmailJS, or your own API endpoint — the validation logic in `js/main.js` (`validateForm`) can stay as-is.
-- **Social links**: GitHub/LinkedIn links in the footer point to placeholder URLs — update with your actual profiles.
-- **Fonts**: loaded from Google Fonts (Space Grotesk, Inter, JetBrains Mono) via CDN — no local font files needed.
+## Contact
+The contact form validates client-side; reach me through GitHub: https://github.com/ArchCity18
 
 ## Deploy on Vercel
 1. Push this folder to a GitHub repo (or drag-and-drop into Vercel's dashboard).
